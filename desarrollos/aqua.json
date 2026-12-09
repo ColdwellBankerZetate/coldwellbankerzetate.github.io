@@ -1,0 +1,233 @@
+{
+ "nombre": "Aqua José Ignacio",
+ "clase": "barrio",
+ "zona": "José Ignacio",
+ "lat": -34.81505,
+ "lng": -54.63918,
+ "estado": {
+  "es": "En venta",
+  "en": "For sale",
+  "pt": "À venda"
+ },
+ "bajada": {
+  "es": "Barrio privado a 1,4 km del pueblo de José Ignacio, sobre una loma de más de 37 hectáreas —el punto más alto de José Ignacio— con vistas abiertas al mar, las sierras y las lagunas. 182 lotes de 1.300 a 3.000 m², con una altimetría que llega a los 40 metros sobre el nivel del mar. Urbanismo y paisajismo de Diego González Pondal; arquitectura de Pacífica Arquitectura. Acceso directo desde Sainz Martínez.",
+  "en": "A private neighborhood 1.4 km from the village of José Ignacio, on a hill of more than 37 hectares —the highest point in José Ignacio— with open views of the sea, the hills and the lagoons. 182 lots from 1,300 to 3,000 m², reaching 40 meters above sea level. Urban and landscape design by Diego González Pondal; architecture by Pacífica Arquitectura. Direct access from Sainz Martínez.",
+  "pt": "Bairro privado a 1,4 km da vila de José Ignacio, sobre uma colina de mais de 37 hectares —o ponto mais alto de José Ignacio— com vistas abertas para o mar, as serras e as lagoas. 182 lotes de 1.300 a 3.000 m², com altitude de até 40 metros acima do nível do mar. Urbanismo e paisagismo de Diego González Pondal; arquitetura de Pacífica Arquitectura. Acesso direto pela Sainz Martínez."
+ },
+ "cifras": [
+  {
+   "valor": "182",
+   "nombre": {
+    "es": "Lotes",
+    "en": "Lots",
+    "pt": "Lotes"
+   }
+  },
+  {
+   "valor": "1.300–3.000 m²",
+   "nombre": {
+    "es": "Superficie de los lotes",
+    "en": "Lot size",
+    "pt": "Área dos lotes"
+   }
+  },
+  {
+   "valor": "37 ha",
+   "nombre": {
+    "es": "Predio",
+    "en": "Total area",
+    "pt": "Área total"
+   }
+  },
+  {
+   "valor": "1,4 km",
+   "nombre": {
+    "es": "Al pueblo de José Ignacio",
+    "en": "To José Ignacio village",
+    "pt": "Até a vila de José Ignacio"
+   }
+  }
+ ],
+ "ventajas": [
+  {
+   "es": "El punto más alto de José Ignacio: visuales abiertas al mar, las sierras, las lagunas y el cielo.",
+   "en": "The highest point in José Ignacio: open views of the sea, the hills, the lagoons and the sky.",
+   "pt": "O ponto mais alto de José Ignacio: vistas abertas para o mar, as serras, as lagoas e o céu."
+  },
+  {
+   "es": "A 1,4 km del pueblo: privacidad y naturaleza a minutos de restaurantes, playas y servicios de José Ignacio y La Juanita.",
+   "en": "1.4 km from the village: privacy and nature minutes from the restaurants, beaches and services of José Ignacio and La Juanita.",
+   "pt": "A 1,4 km da vila: privacidade e natureza a minutos dos restaurantes, praias e serviços de José Ignacio e La Juanita."
+  },
+  {
+   "es": "Lotes amplios, de 1.300 a 3.000 m², con un trazado que deja aire entre las casas.",
+   "en": "Generous lots, from 1,300 to 3,000 m², laid out to leave room between the houses.",
+   "pt": "Lotes amplos, de 1.300 a 3.000 m², com um traçado que deixa espaço entre as casas."
+  },
+  {
+   "es": "Greenways: una red de caminos verdes con vegetación autóctona y paisajismo de autor que separa las propiedades.",
+   "en": "Greenways: a network of green paths with native plants and signature landscaping that separates the properties.",
+   "pt": "Greenways: uma rede de caminhos verdes com vegetação nativa e paisagismo autoral que separa as propriedades."
+  },
+  {
+   "es": "Beach House propio sobre Playa Mansa (Ruta 10), a 5 minutos.",
+   "en": "Its own Beach House on Playa Mansa (Route 10), 5 minutes away.",
+   "pt": "Beach House próprio na Playa Mansa (Rota 10), a 5 minutos."
+  },
+  {
+   "es": "Equipo: urbanismo y paisajismo de Diego González Pondal, arquitectura de Pacífica Arquitectura.",
+   "en": "Team: urban and landscape design by Diego González Pondal, architecture by Pacífica Arquitectura.",
+   "pt": "Equipe: urbanismo e paisagismo de Diego González Pondal, arquitetura da Pacífica Arquitectura."
+  }
+ ],
+ "amenities": [
+  {
+   "es": "Clubhouse de 1.000 m² con restaurant",
+   "en": "1,000 m² clubhouse with restaurant",
+   "pt": "Clubhouse de 1.000 m² com restaurante"
+  },
+  {
+   "es": "Gimnasio de 200 m²",
+   "en": "200 m² gym",
+   "pt": "Academia de 200 m²"
+  },
+  {
+   "es": "Saunas",
+   "en": "Saunas",
+   "pt": "Saunas"
+  },
+  {
+   "es": "Pileta interior de 25 m y exterior de 40 m",
+   "en": "25 m indoor pool and 40 m outdoor pool",
+   "pt": "Piscina interna de 25 m e externa de 40 m"
+  },
+  {
+   "es": "4 canchas de tenis y 3 de pádel",
+   "en": "4 tennis courts and 3 padel courts",
+   "pt": "4 quadras de tênis e 3 de padel"
+  },
+  {
+   "es": "Racquet Club y mini-market",
+   "en": "Racquet Club and mini-market",
+   "pt": "Racquet Club e minimercado"
+  },
+  {
+   "es": "Tajamar con deck para yoga",
+   "en": "Pond with a yoga deck",
+   "pt": "Açude com deck para ioga"
+  },
+  {
+   "es": "Kids & Teens Club",
+   "en": "Kids & Teens Club",
+   "pt": "Kids & Teens Club"
+  },
+  {
+   "es": "Greenways",
+   "en": "Greenways",
+   "pt": "Greenways"
+  },
+  {
+   "es": "Beach House en Playa Mansa: parador, duchas, gastronomía y estacionamiento",
+   "en": "Beach House on Playa Mansa: beach bar, showers, dining and parking",
+   "pt": "Beach House na Playa Mansa: parador, duchas, gastronomia e estacionamento"
+  }
+ ],
+ "fotos": [],
+ "lotes_m2": {
+  "3": 1200,
+  "4": 1200,
+  "5": 1200,
+  "6": 1200,
+  "7": 1354,
+  "9": 1664,
+  "10": 1956,
+  "11": 1568,
+  "13": 1893,
+  "14": 1564,
+  "22": 1416,
+  "23": 1286,
+  "26": 1438,
+  "43": 1211,
+  "50": 1208,
+  "51": 1202,
+  "52": 1500,
+  "53": 1687,
+  "54": 1496,
+  "55": 1366,
+  "56": 1220,
+  "57": 1650,
+  "58": 1596,
+  "59": 1255,
+  "61": 1547,
+  "64": 1203,
+  "65": 1251,
+  "70": 1200,
+  "71": 1560,
+  "72": 1527,
+  "73": 1608,
+  "74": 1382,
+  "76": 1203,
+  "77": 1389,
+  "78": 1838,
+  "80": 1215,
+  "81": 1218,
+  "82": 1206,
+  "83": 1206,
+  "84": 1206,
+  "85": 1206,
+  "86": 1206,
+  "88": 1206,
+  "89": 1206,
+  "90": 1289,
+  "93": 1260,
+  "94": 1221,
+  "95": 1200,
+  "96": 1210,
+  "97": 1214,
+  "98": 1335,
+  "99": 1438,
+  "100": 1363,
+  "101": 1396,
+  "102": 1320,
+  "103": 1284,
+  "104": 1210,
+  "105": 1203,
+  "106": 1202,
+  "107": 1202,
+  "108": 1201,
+  "109": 1200,
+  "122": 1355,
+  "123": 1544,
+  "124": 1647,
+  "125": 1645,
+  "126": 1527,
+  "127": 1248,
+  "128": 1265,
+  "129": 1308,
+  "130": 1224,
+  "135": 1202,
+  "137": 1266,
+  "138": 1294,
+  "139": 1326,
+  "140": 1233,
+  "141": 1290,
+  "150": 1331,
+  "151": 1395,
+  "152": 2004,
+  "153": 1391,
+  "154": 1587,
+  "155": 1568,
+  "164": 1631,
+  "165": 1203,
+  "171": 1299,
+  "173": 1722,
+  "176": 1700,
+  "177": 1504,
+  "178": 1426,
+  "179": 1567,
+  "181": 1353
+ },
+ "destacado": true,
+ "orden": 75,
+ "drive": "https://drive.google.com/drive/folders/17GQZYJmer9mpItjqtLgl3H6K6VHjipMw"
+}
