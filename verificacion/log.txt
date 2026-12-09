@@ -1,0 +1,1 @@
+aqua: recorte alrededor de -34.8105,-54.6375 (2600 m) -> verificacion/aqua-sat.jpg
